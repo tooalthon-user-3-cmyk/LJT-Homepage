@@ -10,4 +10,3 @@ citation: 'Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhan
 ---
 
 First author: Junteng Liu  
-Has GitHub code repository: Vision4Chart
