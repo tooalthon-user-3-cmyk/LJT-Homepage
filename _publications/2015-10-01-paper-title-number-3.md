@@ -10,4 +10,3 @@ citation: 'Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He (2024). "On the Univers
 ---
 
 First author: Junteng Liu  
-Has GitHub code repository: Universal_Truthfulness_Hyperplane
