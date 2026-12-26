@@ -60,7 +60,7 @@ Junteng Liu's research focuses on natural language processing and machine learni
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**  
    First author. Published on arXiv. Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.  
-   [Publication details]({{ base_path }}/publication/synlogic/) · GitHub code repository: Vision4Chart
+   [Publication details]({{ base_path }}/publication/synlogic/)
 
 2. **On the Perception Bottleneck of VLMs for Chart Understanding**  
    First author. Published on arXiv. Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.  
@@ -70,7 +70,7 @@ Junteng Liu's research focuses on natural language processing and machine learni
 
 1. **On the Universal Truthfulness Hyperplane Inside LLMs**  
    First author. Published at EMNLP 2024. Co-authors: Shiqi Chen, Yu Cheng, Junxian He.  
-   [Publication details]({{ base_path }}/publication/on-the-universal-truthfulness-hyperplane-inside-llms/) · GitHub code repository: Universal_Truthfulness_Hyperplane
+   [Publication details]({{ base_path }}/publication/on-the-universal-truthfulness-hyperplane-inside-llms/)
 
 2. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**  
    Co-authored at ICML 2024. Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.  
